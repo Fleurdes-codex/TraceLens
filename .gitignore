@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Log files
+*.log
+*.log.gz
+*.log.*
+
+# Keep demo logs
+!examples/demo.log.gz
+
+# Generated HTML reports
+*.html
+!TraceLens.html
+!tracelens/report.html
+
+# Generated JSON reports
+*.json
+!examples/summary.json
+
+# JSON Lines
+*.jsonl
+!examples/sample.jsonl
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
