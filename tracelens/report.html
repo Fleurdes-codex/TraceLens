@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>TraceLens · Nginx 日志分析报告</title>
+<style>/*THEME*/</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M3 21 11 7H19L7 28Z" fill="#4fe7d2"/><path d="M12 29 24 7H32L20 29Z" fill="#28c5b6"/><path d="M25 29 31 18 35 25 33 29Z" fill="#9ffbec"/></svg>TraceLens</div>
+<nav><button data-tab="0">分析概览</button><button data-tab="1">接口明细</button><button data-tab="2">异常时段 <span id="badge"></span></button></nav>
+<div class="actions"><button id="help" title="分析说明" aria-label="分析说明"></button><button id="download">导出复盘</button></div>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><div class="row"><h1 id="title">访问日志概览</h1><span id="source"></span></div><div id="info"></div></div><div class="field" id="filter"><select aria-label="选择分析时段" id="range"></select></div></div>
+<div id="notice"></div><div id="metrics"></div>
+<div id="overview">
+<div class="grid">
+<section class="chart"><div class="row split"><h2>请求趋势</h2><div class="legend"><i></i>全部请求<i class="red"></i>5xx 错误</div></div><div id="plot"></div></section>
+<section><div class="row split"><h2>状态码分布</h2><small>HTTP</small></div><div id="codes"></div></section>
+</div></div>
+<div class="grid" id="lower">
+<section id="routes"><div class="row split"><h2 id="rtTitle">接口错误排行</h2><button class="link" id="more">全部接口 →</button><label id="searchbox"><input type="search" id="search" placeholder="搜索接口或请求方法" aria-label="搜索接口或请求方法"></label></div><div class="scroll" id="table"></div></section>
+<section id="insight"></section>
+</div>
+<div id="events"></div>
+<footer><span>TraceLens &nbsp; / &nbsp; Nginx 访问日志分析</span><button id="details">数据口径与解析说明</button></footer>
+</main>
+<dialog id="dialog"><div class="row split"><h2 id="dialogtitle"></h2><button id="close" aria-label="关闭">×</button></div><div id="content"></div></dialog>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>/*SCRIPT*/</script>
+</body></html>
